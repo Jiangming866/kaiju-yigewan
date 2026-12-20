@@ -1,5 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<!-- ★ 2026-11-29：`data-ui-theme="beauty"` 是**静态标记**，不是"当前主题"。
+     双主题机制已移除，美化版是唯一界面：
+       · 它只给 styles/theme-beauty.css 当作用域前缀（那里的每条选择器都以它开头）；
+       · 没有第二档、没有开关、没有 JS 去改它（原 utils/uiTheme.js 已删）。
+     ⚠️ 别把它改成动态属性——那等于把"可切换"重新引回来。
+     ⚠️ 也别删掉它：删了这一份样式表整份失效，界面会退回 game.css 的裸版。 -->
+<html lang="zh-CN" data-ui-theme="beauty">
 <head>
   <meta charset="UTF-8" />
   <!-- viewport-fit=cover（2026-11-04 移动端适配）：让页面铺到刘海/圆角之外，
@@ -12,8 +18,8 @@
   <!-- 手机浏览器地址栏/状态栏配色，与 --bg 同色，滚动时不成"两种米黄" -->
   <meta name="theme-color" content="#F5F1E9" />
   <title>开局一个碗</title>
-  <script type="module" crossorigin src="./assets/index-BAvsxyHF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CZ_YeJee.css">
+  <script type="module" crossorigin src="./assets/index-frLLlBKE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CrEw_8oH.css">
 </head>
 <body>
   <div id="root"></div>
