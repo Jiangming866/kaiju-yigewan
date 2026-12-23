@@ -15,11 +15,15 @@
        把**布局视口**一起压矮，100dvh 随之下缩 → 对话页的输入框始终在键盘之上，
        不会出现"打字时看不见自己打了什么"。iOS 不认这个值（由 visualViewport 兜底）。 -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <!-- 手机端竖屏锁定（2026-12-23）：国产内核（QQ / UC / 微信 X5 等）认这两条 —— 和
+       SettingsPanel 里的 screen.orientation.lock('portrait') 是双保险；Chrome 等忽略它们。 -->
+  <meta name="screen-orientation" content="portrait" />
+  <meta name="x5-orientation" content="portrait" />
   <!-- 手机浏览器地址栏/状态栏配色，与 --bg 同色，滚动时不成"两种米黄" -->
   <meta name="theme-color" content="#F5F1E9" />
   <title>开局一个碗</title>
-  <script type="module" crossorigin src="./assets/index-DD4PNb1m.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B56IZTkz.css">
+  <script type="module" crossorigin src="./assets/index-CsTwQ4xY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CZFSmCwm.css">
 </head>
 <body>
   <div id="root"></div>
